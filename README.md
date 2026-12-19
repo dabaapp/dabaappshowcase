@@ -260,7 +260,7 @@ $env:JAVA_HOME = "C:\Program Files\Android\Android Studio\jbr"
 ### 📱 Official Daba App Channels
 | Platform | Handle / Link | Purpose |
 |:---|:---|:---|
-| 🌐 **Official Portal** | [dabaapp.web.app](https://dabaapp.web.app/) | Official Web Platform, Merchant Partnerships & Info |
+| 🌐 **Official Portal** | [dabaappappofficiel](https://dabaappofficiel.com) | Official Web Platform, Merchant Partnerships & Info |
 | 📸 **Instagram** | [@daba.app](https://www.instagram.com/daba.app) | Daily Stories, Partner Spotlights & Live Updates |
 | 🎵 **TikTok** | [@daba.app](https://www.tiktok.com/@daba.app) | Reels, Street Culture & Behind-the-Scenes |
 | 📘 **Facebook Page** | [dabaapp](https://web.facebook.com/dabaapp) | Official Announcements & Community News |
