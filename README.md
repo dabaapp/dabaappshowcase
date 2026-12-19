@@ -16,7 +16,7 @@
 
 <br/>
 
-[![Website](https://img.shields.io/badge/Official%20Website-dabaapp.web.app-D4AF37?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dabaappofficiel.com)
+[![Website](https://img.shields.io/badge/Official%20Website-dabaappofficiel.com-D4AF37?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dabaappofficiel.com)
 [![Instagram](https://img.shields.io/badge/Instagram-@daba.app-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/daba.app)
 [![TikTok](https://img.shields.io/badge/TikTok-@daba.app-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@daba.app)
 [![Facebook](https://img.shields.io/badge/Facebook-dabaapp-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://web.facebook.com/dabaapp)
